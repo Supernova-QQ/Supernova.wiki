@@ -1,17 +1,17 @@
 # 🚀 supernova 의 코딩 컨벤션
 
-## 📍 Branch
+## 💫 Branch
 
 > 브랜치는 `main`, `develop`, `feature` 를 사용하며 추가적인 브랜치는 feature의 하위로 생성합니다.
 > 
 
-### 🧷  작업 규칙
+### ✨ 작업 규칙
 
 - 작업을 시작하기 전 Issue 를 발행합니다.
 - 하나의 이슈는 가능한 하나의 커밋으로 구현합니다.
 - PR 요청 당사자가 스스로 merge 합니다.
 
-### 🧷  branch 규칙
+### ✨ branch 규칙
 
 - **이름 형식** → **feature/domain-이슈번호**
     - ex) feature/post-1
@@ -24,9 +24,9 @@
 
 ---
 
-## 📍 Issue/PR Convention
+## 💫 Issue/PR Convention
 
-### 🧷  Issue
+### ✨ Issue
 
 - **제목 형식** → **[Domain] 내용 요약**
     - ex) [FEATURE] 게시글 생성 기능 구현
@@ -34,7 +34,7 @@
 - 기능에 관련된 Issue라면 **Projects** 를 태그합니다.
 - 이후 PR과 연동하여(PR 생성 시 Issue 를 태그하여) 진행상황을 공유합니다.
 
-### 🧷  PR
+### ✨ PR
 
 - **제목 형식 → [FEATURE] 구현한 내용**
     - ex) [FEATURE] 게시글 생성 기능 구현
@@ -49,13 +49,13 @@
 
 ---
 
-## 📍 Commit Convention
+## 💫 Commit Convention
 
-### **🧷 형식**
+### ✨ 형식
 
 `태그`: `구현한 내용`
 
-### **🧷 예시**
+### ✨ 예시
 
 feat: Oauth2.0 기반의 카카오 로그인 구현
 
@@ -77,7 +77,7 @@ feat: Oauth2.0 기반의 카카오 로그인 구현
 
 ---
 
-## 📍 Java Style
+## 💫 Java Style
 
 > 구글의 코딩 컨벤션을 기본으로 합니다.
 > 
@@ -86,9 +86,9 @@ feat: Oauth2.0 기반의 카카오 로그인 구현
 
 ---
 
-## 📌  File Naming & Structure
+## 💫 File Naming & Structure
 
-### 🧷 File Naming
+### ✨ File Naming
 
 각 파일의 명명 규칙은 다음을 따릅니다.
 
@@ -100,7 +100,7 @@ feat: Oauth2.0 기반의 카카오 로그인 구현
     - [name]Controller
     - 이하 동일, 아래 예시 참조.
 
-### 🧷 File Structure
+### ✨ File Structure
 
 ![image](https://github.com/user-attachments/assets/5aae18da-4d22-4e5a-b116-a228c094bae2)
 
@@ -126,7 +126,7 @@ feat: Oauth2.0 기반의 카카오 로그인 구현
 
 ---
 
-## 📍 Conflict, Push
+## 💫 Conflict, Push
 
 - develop 브랜치 동기화
     
